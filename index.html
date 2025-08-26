@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, My Friend!</title>
+    <!-- Use the Inter font from Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom styles for the audio and video players to ensure consistent look */
+        audio, video {
+            width: 100%;
+            border-radius: 1rem; /* Rounded corners */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        /* Style for the gift box icon */
+        .gift-icon {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-indigo-50 to-purple-50 text-gray-800 flex flex-col items-center justify-center min-h-screen p-6">
+
+    <main class="bg-white shadow-2xl rounded-3xl w-full max-w-4xl p-8 sm:p-12 space-y-12 transform transition-all duration-300">
+        
+        <!-- Header Section -->
+        <header class="text-center">
+            <div class="inline-block gift-icon text-5xl text-purple-600 mb-4">🎁</div>
+            <h1 class="text-5xl sm:text-6xl font-extrabold text-indigo-700 leading-tight">Happy Birthday!</h1>
+            <p class="text-xl sm:text-2xl text-gray-500 mt-2">A little gift from me to you, across the miles.</p>
+        </header>
+
+        <!-- Heartfelt Letter Section -->
+        <section class="border-t border-purple-200 pt-8">
+            <h2 class="text-3xl font-bold text-gray-700 mb-4">A Heartfelt Letter</h2>
+            <div class="bg-gray-50 p-6 rounded-2xl shadow-inner text-lg leading-relaxed text-gray-700">
+                <p class="mb-4">My dearest friend,</p>
+                <p class="mb-4">Wishing you the happiest of birthdays! Even though we can't celebrate in person, I wanted to create something special to show you how much you mean to me. I'm so grateful for our friendship and all the memories we've made, both digital and in the rare moments we get to connect face-to-face. You are an incredible person, and I hope this new year brings you immense joy, success, and everything you've ever hoped for. May your day be as bright as your spirit!</p>
+                <p>With love,</p>
+                <p class="mt-4 font-semibold">Your friend</p>
+            </div>
+        </section>
+
+        <!-- Image Gallery Section -->
+        <section class="border-t border-purple-200 pt-8">
+            <h2 class="text-3xl font-bold text-gray-700 mb-6">Our Favorite Memories</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <!-- Visible images from a public source -->
+                <img src="https://images.unsplash.com/photo-1542451381-424f46924b17?w=600&auto=format&fit=crop" alt="A photo of our friendship" class="w-full h-auto rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                <img src="https://images.unsplash.com/photo-1517457210741-9257d07945d8?w=600&auto=format&fit=crop" alt="A photo of our friendship" class="w-full h-auto rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                <img src="https://images.unsplash.com/photo-1490278786445-56f1dd46f363?w=600&auto=format&fit=crop" alt="A photo of our friendship" class="w-full h-auto rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                <img src="https://images.unsplash.com/photo-1519751138087-5bf79df62d27?w=600&auto=format&fit=crop" alt="A photo of our friendship" class="w-full h-auto rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
+            </div>
+        </section>
+
+        <!-- Audio Message Section -->
+        <section class="border-t border-purple-200 pt-8">
+            <h2 class="text-3xl font-bold text-gray-700 mb-4">An Audio Message</h2>
+            <p class="text-gray-600 mb-4">Press play to hear a special birthday message from me!</p>
+            <!-- Replace the 'src' attribute with the URL to your .mp3 or .wav file -->
+            <audio controls class="w-full bg-gray-100 p-4 rounded-xl shadow-md">
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <!-- Video Message Section -->
+        <section class="border-t border-purple-200 pt-8">
+            <h2 class="text-3xl font-bold text-gray-700 mb-4">A Video Message</h2>
+            <p class="text-gray-600 mb-4">Watch this video to see a short clip I made for you!</p>
+            <!-- Replace the 'src' attribute with the URL to your .mp4 file -->
+            <video controls class="w-full rounded-2xl shadow-xl">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+
+    </main>
+
+</body>
+</html>
